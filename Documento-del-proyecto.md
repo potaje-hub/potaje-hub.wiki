@@ -20,9 +20,12 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Encina Martínez, Miguel](https://github.com/MiguelEncina) | HH | XX | YY | ZZ | II | Descripción breve 
+[Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | HH | XX | YY | ZZ | II | Descripción breve 
+[De Celis Hurtado, Fernando José](https://github.com/ferdehur) | HH | XX | YY | ZZ | II | Descripción breve 
+[Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | HH | XX | YY | ZZ | II | Descripción breve 
+[Godoy Fernandez, David](https://github.com/Davgodfer) | HH | XX | YY | ZZ | II | Descripción breve 
+[Tortorici Bartús, Daniel](https://github.com/DanTorBar) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
