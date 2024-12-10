@@ -1,4 +1,4 @@
-# Nombre del proyecto, por ejemplo: potaje-hub
+potaje-hub
 * grupo 1
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
