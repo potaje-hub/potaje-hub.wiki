@@ -15,7 +15,7 @@ potaje-hub
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/potaje-hub/potaje-hub) 
-* [sistema desplegado](https://loquesea.com.es) 
+* [sistema desplegado](https://potaje-hub.onrender.com) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
