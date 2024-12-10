@@ -16,6 +16,6 @@ potaje-hub
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/potaje-hub/potaje-hub) 
 * [sistema desplegado](https://potaje-hub.onrender.com) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/index.php/P%C3%A1gina_Principal) 
+* [repositorio original de uvlhub](https://github.com/diverso-lab/uvlhub) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
