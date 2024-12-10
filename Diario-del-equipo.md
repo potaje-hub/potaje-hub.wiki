@@ -1,25 +1,23 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
-
-Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo
+Aquí se llevará el diario del equipo. Se detallarán las decisiones de interés para el desarrollo del proyecto en equipo.
 
 potaje-hub
 * grupo 1
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
+* [Castellanos Compaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos)
+* [de Celis Hurtado, Fernando José](https://github.com/ferdehur)
 * [Encina Martínez, Miguel](https://github.com/MiguelEncina)
-* [Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos)
-* [De Celis Hurtado, Fernando José](https://github.com/ferdehur)
-* [Noguera Gonzalez, Hector](https://github.com/HectorNG480)
 * [Godoy Fernández, David](https://github.com/Davgodfer)
+* [Noguera Gonzalez, Hector](https://github.com/HectorNG480)
 * [Tortorici Bartús, Daniel](https://github.com/DanTorBar)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 5
+* Total de reuniones presenciales: 2
+* Total de reuniones virtuales: 3
+* Total de tiempo empleado en reuniones presenciales: 60 minutos
+* Total de tiempo empleado en reuniones virtuales: 90 minutos
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2024-01
