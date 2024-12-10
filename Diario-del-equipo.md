@@ -27,10 +27,10 @@ potaje-hub
   * Difícil:
     - Advanced Filtering
     - Bot integration
-    Medio:
+  * Medio:
     - Download in different formats
     - Download all datasets
-    Fácil: 
+  * Fácil: 
     - Sign up validation
     - Register developer
   * A esto se le añade el Work Item de Fakenodo que es de obligado cumplimiento.
