@@ -23,7 +23,7 @@ potaje-hub
 ## ACTA 2024-01
 * Asistentes: Héctor, Pablo Jesús, Fernando, Daniel, Miguel, David
 * Acuerdos tomados:
-  Acuerdo 2024-01-01: se han seleccionado los Work Items que van a ser desarrollados en el proyecto. Se detallan a continuación:
+ * Acuerdo 2024-01-01: se han seleccionado los Work Items que van a ser desarrollados en el proyecto. Se detallan a continuación:
   * Difícil:
     - Advanced Filtering
     - Bot integration
@@ -33,7 +33,7 @@ potaje-hub
   * Fácil: 
     - Sign up validation
     - Register developer
- A esto se le añade el Work Item de Fakenodo que es de obligado cumplimiento.
+ * A esto se le añade el Work Item de Fakenodo que es de obligado cumplimiento.
 
 ## ACTA 2024-02
 * Asistentes: A, B, C
