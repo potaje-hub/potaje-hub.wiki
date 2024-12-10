@@ -1,6 +1,6 @@
 Aquí se llevará el diario del equipo. Se detallarán las decisiones de interés para el desarrollo del proyecto en equipo.
 
-potaje-hub
+# Nombre del proyecto: potaje-hub
 * grupo 1
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
@@ -23,7 +23,7 @@ potaje-hub
 ## ACTA 2024-01
 * Asistentes: Héctor, Pablo Jesús, Fernando, Daniel, Miguel, David
 * Acuerdos tomados:
-  * Acuerdo 2024-01-01: se han seleccionado los Work Items que van a ser desarrollados en el proyecto. Se detallan a continuación:
+Acuerdo 2024-01-01: se han seleccionado los Work Items que van a ser desarrollados en el proyecto. Se detallan a continuación:
   * Difícil:
     - Advanced Filtering
     - Bot integration
@@ -33,7 +33,7 @@ potaje-hub
   * Fácil: 
     - Sign up validation
     - Register developer
-  * A esto se le añade el Work Item de Fakenodo que es de obligado cumplimiento.
+A esto se le añade el Work Item de Fakenodo que es de obligado cumplimiento.
 
 ## ACTA 2024-02
 * Asistentes: A, B, C
