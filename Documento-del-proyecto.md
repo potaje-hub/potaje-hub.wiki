@@ -20,12 +20,12 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Encina Martínez, Miguel](https://github.com/MiguelEncina) | HH | XX | YY | ZZ | II | Descripción breve 
-[Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | HH | XX | YY | ZZ | II | Descripción breve 
-[De Celis Hurtado, Fernando José](https://github.com/ferdehur) | HH | XX | YY | ZZ | II | Descripción breve 
-[Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | HH | XX | YY | ZZ | II | Descripción breve 
-[Godoy Fernandez, David](https://github.com/Davgodfer) | HH | XX | YY | ZZ | II | Descripción breve 
-[Tortorici Bartús, Daniel](https://github.com/DanTorBar) | HH | XX | YY | ZZ | II | Descripción breve 
+[Encina Martínez, Miguel](https://github.com/MiguelEncina) | HH | XX | YY | ZZ | II | Advance filtering
+[Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | HH | XX | YY | ZZ | II | Donwload all datasets
+[De Celis Hurtado, Fernando José](https://github.com/ferdehur) | HH | XX | YY | ZZ | II | Register developer
+[Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | HH | XX | YY | ZZ | II | Download in different formats, Fakenodo
+[Godoy Fernandez, David](https://github.com/Davgodfer) | HH | XX | YY | ZZ | II | Sign up validation 
+[Tortorici Bartús, Daniel](https://github.com/DanTorBar) | HH | XX | YY | ZZ | II | Bot integration
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -35,12 +35,6 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
-
-### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
