@@ -73,27 +73,6 @@ Se ha realizado la asignación de Work Items para cada miembro del equipo.
 
 El Work Item de fakenodo será realizado por Héctor.
 
-## ACTA 2024-03
-Asistentes: Héctor, Pablo Jesús, Fernando José, Daniel, Miguel, David
-
-Acuerdos tomados:
-
-* Acuerdo 2024-03-01:
-
-Se ha realizado la asignación de Work Items para cada miembro del equipo.
-  * Difícil:
-    - Advanced Filtering -> Miguel
-    - Bot integration -> Daniel
-  * Medio:
-    - Download in different formats -> Héctor
-    - Download all datasets -> Pablo
-  * Fácil: 
-    - Sign up validation -> David
-    - Register developer -> Fernando
-  
-
-El Work Item de fakenodo será realizado por Héctor.
-
 ## ACTA 2024-04
 Asistentes: Héctor, Pablo Jesús, Fernando José, Daniel, Miguel, David
 
