@@ -31,7 +31,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 19 | 27 | 422 | 6 | 3, 56, 49, 52, 60 | Donwload all datasets
 [De Celis Hurtado, Fernando José](https://github.com/ferdehur) | 19 | 16 | 304 | 10 | 6, 51, 53, 54, 55, 65 | Register developer
 [Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 23 | 50 | 14841 | ZZ | 4, 9, 10, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
-[Godoy Fernandez, David](https://github.com/Davgodfer) | 19 | 21 | YY | 6 | 5, 63 | Sign up validation 
+[Godoy Fernandez, David](https://github.com/Davgodfer) | 19 | 17 | YY | 6 | 5, 63 | Sign up validation 
 [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 27 | 56 | 3886 | ZZ | 1, 12, 26, 27, 31, 40, 44 | Bot integration
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
