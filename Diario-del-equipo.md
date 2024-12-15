@@ -83,3 +83,13 @@ Acuerdos tomados:
 * Acuerdo 2024-04-01:
 
 Se decidió desplegar en render la aplicación.
+
+## ACTA 2024-05
+Asistentes: Héctor, Pablo Jesús, Fernando José, Daniel, Miguel, David
+
+Acuerdos tomados:
+
+* Acuerdo 2024-05-01:
+
+Se realizará un workflow de Docker para complementar el despliegue en Vagrant y Render.
+El vídeo se realizará individualmente y luego se editará para unirlo.
