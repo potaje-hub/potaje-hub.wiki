@@ -11,7 +11,7 @@
 | [Encina Martínez, Miguel](https://github.com/MiguelEncina) | [1-10] |
 | [Godoy Fernández , David](https://github.com/Davgodfer) | [1-10] |
 | [Noguera Gonzalez, Hector](https://github.com/HectorNG480) | [1-10] |
-| [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | [1-10] |
+| [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 10 |
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/potaje-hub/potaje-hub)
