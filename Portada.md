@@ -6,7 +6,7 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Castellanos Compaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | [1-10] |
+| [Castellanos Compaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 7 |
 | [De Celis Hurtado, Fernando José](https://github.com/ferdehur) | [1-10] |
 | [Encina Martínez, Miguel](https://github.com/MiguelEncina) | [1-10] |
 | [Godoy Fernández , David](https://github.com/Davgodfer) | [1-10] |
