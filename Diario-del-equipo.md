@@ -1,7 +1,7 @@
 Aquí se llevará el diario del equipo. Se detallarán las decisiones de interés para el desarrollo del proyecto en equipo.
 
 # Nombre del proyecto: potaje-hub
-* grupo 1
+* Grupo 1
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
