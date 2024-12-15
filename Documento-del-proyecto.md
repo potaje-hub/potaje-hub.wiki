@@ -31,7 +31,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 19 | 27 | 422 | 6 | 3, 56, 49, 52, 60 | Donwload all datasets
 [De Celis Hurtado, Fernando José](https://github.com/ferdehur) | 19 | 16 | 304 | 10 | 6, 51, 53, 54, 55, 65 | Register developer
 [Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 23 | 50 | 14841 | ZZ | 4, 9, 10, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
-[Godoy Fernandez, David](https://github.com/Davgodfer) | 19 | XX | YY | 6 | 5, 63 | Sign up validation 
+[Godoy Fernandez, David](https://github.com/Davgodfer) | 19 | 21 | YY | 6 | 5, 63 | Sign up validation 
 [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 27 | 56 | 3886 | ZZ | 1, 12, 26, 27, 31, 40, 44 | Bot integration
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
@@ -57,6 +57,8 @@ Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 
 # 4 Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+
+El ejercicio propuesto será modificar el botón de "Download all" del Work Item "Download all datasets". Se propone simplemente cambiar el color del botón ya que este ejercicio se enfoca más en la gestión de la configuración y como trataremos dicho cambio.
 
 # 5 Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
