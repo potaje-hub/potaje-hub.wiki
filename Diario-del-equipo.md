@@ -72,6 +72,7 @@ Se ha realizado la asignación de Work Items para cada miembro del equipo.
   
 
 El Work Item de fakenodo será realizado por Héctor.
+
 Las incidencias de los Work Items será todas creadas por Daniel para facilitar su gestión.
 
 ## ACTA 2024-04
