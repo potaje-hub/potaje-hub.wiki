@@ -28,12 +28,12 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Encina Martínez, Miguel](https://github.com/MiguelEncina) | 35 | 30 | 11131 | ZZ | 9, 10, 11, 12, 35, 43 | Advance filtering
-[Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 25 | 31 | 686 | 6 | 3, 56, 49, 52, 60 | Donwload all datasets, Register developer (Edit profile)
+[Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 25 | 31 | 686 | 6 | 3, 56, 49, 52, 60, 70 | Donwload all datasets, Register developer (Edit profile)
 [De Celis Hurtado, Fernando José](https://github.com/ferdehur) | 19 | 16 | 304 | 10 | 6, 51, 53, 54, 55, 65 | Register developer
 [Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 36 | 50 | 14841 | 7 | 4, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
 [Godoy Fernandez, David](https://github.com/Davgodfer) | 21 | 17 | 288 | 6 | 5, 63 | Sign up validation 
 [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 27 | 56 | 3886 | ZZ | 1, 26, 27, 31, 40, 44 | Bot integration
-**TOTAL** | 156  | 197 | 30.908 | tZZ | 31 | Descripción breve 
+**TOTAL** | 163  | 200 | 31.136 | tZZ | 32 | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
