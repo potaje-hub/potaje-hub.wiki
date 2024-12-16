@@ -149,11 +149,24 @@ Con respecto a la gestión de conflictos, podemos encontrar tres tipos:
 ### 6. **Gestión de incidencias**
 Con respecto a las incidencias, siempre que un miembro del grupo se encuentre con algún bug durante el desarrollo de alguna funcionalidad, este deberá crear una issue en GitHub indicando claramente el error producido, y los pasos previos realizados, así como la prioridad y la urgencia de la incidencia en cuestión.
 
+### 7. **Ejemplo de cambio**
+Pongamos el ejemplo de que queremos añadir una nueva fucionalidad al proyecto que nos ha llegado mediante una solicitud de cambio a través de una issue en GitHub de un usuario como, por ejemplo, añadir una funcionalidad para intercambiar mensajes con los autores de los modelos. El equipo de desarrollo procedería de la siguiente forma:
+1. evaluaría y analizaría el impacto del cambio, y etiquetaría la issue según la prioridad, la dificultad y rol. La issue permanecería en el repositorio hasta que el equipo considere oportuno abordarla dependiendo del resto de issues y la prioridad de cada una.
+2. Una vez que es momento de abordar la issue, se asignaría esta a uno o varios miembros del equipo de desarrollo y se repartiría el trabajo.
+3. Los encargados de la issue crearían una nueva rama, a partir de la rama main, que está siempre actualizada y con una versión estable, con el nombre feat-messagebox, por ejemplo.
+4. En esa nueva rama, se implementaría toda la funcionalidad con sus correspondientes tests para asegurarse de que todo funciona correctamente.
+5. Una vez que se ha terminado por completo la funcionalidad, se actualiza la rama con el contenido de la rama **main** mediante un pull, en caso de que la rama **main** haya sufrido modificaciones en el proceso, para resolver los posibles conflictos de *merge* en la nueva rama y no en **main** directamente.
+6. Una vez que está la rama estable y sin conflictos con todo funcionando, se crea una *pull request* para introducir los cambios en la rama **main**. 
+7. Se comprueba que la *pull request* pasa todos los checks de los *workflows* y una o varias personas del equipo que **no** hayan trabajado en la implementación de la funcionalidad, comprueba que todo funcione correctamente.
+8. Si se encuentran errores, el revisor agrega un comentario en la *pull request* solicitando la revisión y arreglo de ese error. Si se trata de un error importante, se crearía, además, una issue con los detalles del fallo.
+9. Si todo está en orden, el revisor aprueba la *pull request* y se añadiría el contenido de la funcionalidad definitivamente en la rama **main**. 
+10. Posteriormente, y si no se ha realizado antes de manera automática mediante el mensaje de los commits, se cerraría la issue correspondiente agregando un comentario para informar al usuario inicial de la adición de esta nueva funcionalidad.
+
 
 # 3 Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
-Para el entorno de desarrollo se ha utilizado una imagen de Ubuntu obtenida del [repositorio oficial](https://ubuntu.com/download) y las versiones de todas las librerías utilizadas están implíticitas en el documento requirements.txt. A continuación, se explican los pasos necesarios para la instalación y puesta en marcha de la aplicación:
+Para el entorno de desarrollo se ha utilizado una imagen de Ubuntu obtenida del [repositorio oficial](https://ubuntu.com/download) y las versiones de todas las librerías utilizadas están implícitas en el documento requirements.txt o utilizan la última versión. A continuación, se explican los pasos necesarios para la instalación y puesta en marcha de la aplicación:
 
 ## Prerequisites
 
@@ -268,3 +281,11 @@ El ejercicio propuesto será modificar el botón de "Download all" del Work Item
 
 # 5 Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+Como conclusión, el trabajo realizado en este proyecto, ha sido muy lucrativo para aprendizaje de todos los miembros del equipo de desarrollo. En este proyecto hemos aprendido la importancia del cómo se hacen las cosas y la necesidad de establecer unas pautas a seguir para que todos los integrantes del equipo funcionen de la misma forma de modo que se facilite la coordinación y la compenetración y se reduzca eficazmente el número de conflictos que pueden llegar a aparecer a lo largo del proyecto. 
+
+Durante el desarrollo del proyecto el equipo ha ido mejorando en estas competencias y se ha visto el progreso con el paso de las semanas en la implementación de tareas de integración continua, automatización o elaboración de plantillas. También hemos experimentado el proceso de madurez dentro del equipo de desarrollo y de como, a través de la comunicacion y el respeto, se ha conseguido que todos trabajemos para alcanzar un objetivo común y podamos finalizar con las tareas propuestas por la asignatura.
+
+De cara a implementaciones futuras para este proyecto, hemos pensado en algunas propuestas de mejora que podrían resultar interesantes y útiles de cara al producto final:
+- Implementación de un buzón de intercambio de mensajes entre usuarios, o añadir comentarios directamente a los autores de los modelos.
+ 
