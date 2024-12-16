@@ -33,7 +33,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 36 | 50 | 14841 | 7 | 4, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
 [Godoy Fernandez, David](https://github.com/Davgodfer) | 19 | 17 | 288 | 6 | 5, 63 | Sign up validation 
 [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 27 | 56 | 3886 | ZZ | 1, 26, 27, 31, 40, 44 | Bot integration
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | 156  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
