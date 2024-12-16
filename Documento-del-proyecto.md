@@ -27,12 +27,12 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Encina Martínez, Miguel](https://github.com/MiguelEncina) | 35 | 30 | 11131 | ZZ | 2, 11, 35, 43 | Advance filtering
-[Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 20 | 28 | 458 | 6 | 3, 56, 49, 52, 60, 70 | Donwload all datasets
+[Encina Martínez, Miguel](https://github.com/MiguelEncina) | 35 | 30 | 11131 | ZZ | 9, 10, 11, 12, 35, 43 | Advance filtering
+[Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 20 | 28 | 458 | 6 | 3, 56, 49, 52, 60 | Donwload all datasets
 [De Celis Hurtado, Fernando José](https://github.com/ferdehur) | 19 | 16 | 304 | 10 | 6, 51, 53, 54, 55, 65 | Register developer
-[Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 34 | 60 | 14841 | 7 | 4, 9, 10, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
+[Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 33 | 50 | 14841 | 7 | 4, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
 [Godoy Fernandez, David](https://github.com/Davgodfer) | 19 | 17 | YY | 6 | 5, 63 | Sign up validation 
-[Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 27 | 56 | 3886 | ZZ | 1, 12, 26, 27, 31, 40, 44 | Bot integration
+[Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 27 | 56 | 3886 | ZZ | 1, 26, 27, 31, 40, 44 | Bot integration
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -49,8 +49,106 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 ## 2.1 Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
+UvlHub es un repositorio de modelos de características en formato UVL siguiendo principios de la ciencia abierta, integrado con Zenodo para un almacenamiento robusto de los datos y para un analisis avanzado de los modelos.
+
+Durante la realización del proyecto de potaje-hub, se han implementado las siguientes propuestas de cambio, recogidas en *work items* (WI):
+
+- Advance filtering: en este WI se ha modificado el módulo de explore, ya existente en el proyecto original, que se encargaba de obtener los *datasets* de la base de datos implementando *queries* que soportaban la posibilidad de filtrar dichos *datasets* según autor, título, descripción, afiliación, etc. a través de una entrada de texto; así como por tipos u ordenados de más recientes a más antiguos y viceversa.
+A estas opciones de filtrado, se han añadido dos adicionales: por un lado, tenemos el filtrado por número de modelos; y, por otro lado, tenemos el filtrado por número de *features*.  Ambos filtrados están implementados mediante la entrada de un valor númerico implementada en el html de la vista, que se pasa en la petición del método hacia el controlador del archivo routes.js, que a su vez lo pasa al servicio, que lo hace llegar hasta el repositorio donde se combina con el resto de filtrados ya existentes mediante la operación lógica **and**. El método comprueba el valor introducido por el usuario en la entrada, con los valores de las métricas de cada dataset almacenadas en la base de datos.
+
+- Download all datasets:
+
+- Register developer: 
+
+- Download in different formats:
+
+- Fakenodo:
+
+- Sign up validation:
+
+- Bot integration:
+
+
 ## 2.2 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+
+1. **Política de ramas**
+Con respecto a la política de ramas:
+
+- Se dispondrá de una rama ***main*** siempre estable y funcional que contenga la versión de la última *release* del sistema. 
+- Por cada tarea que se vaya a realizar agregando nuevas funcionalidades al proyecto se creará una rama ***feature*** a partir de la última versión de la rama ***main.*** Una vez que se haya terminado la funcionalidad, se *mergeará* la *feature* con la *main* mediante una ***pull request*** que tendrá que ser revisada por, al menos, un miembro del grupo que no haya participado en la feature en cuestión. Una vez se complete la ***pull request***, la rama de la *feature* se eliminará automáticamente.
+- Para corregir errores o bugs se creará una rama aparte llamada ***hotfix*** a partir de la rama donde se quiera arreglar el error encontrado.
+
+2. **Política de *commits***
+Con respecto a la política de *commits* se respetará la estructura de ***conventional commits**,* de la forma:
+
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)]
+
+Donde *type* puede ser*:*
+
+- **fix**: si se trata de un error o bugs 
+- **feat**: en caso de que se añada una nueva funcionalidad.
+- **docs**: si es necesario añadir documentación.
+- **refactor**: si se realiza alguna tarea de refactorización de código.
+
+Por otro lado, y según el enunciado del proyecto:
+
+- Los *commits* deben hacerse con el mismo nombre de usuario para cada componente del equipo. Si hay N componentes, debe haber N nombres de usuarios. 
+- Debe tener un repositorio de código en el que se haya guardado toda la historia del proyecto.
+- Debe tener al menos los *commits* que se indican en el enunciado (0,2 *commits* por miembro del equipo y hora) y una participación homogénea de *commits* por parte de todos los componentes del equipo.
+
+
+3. **Política de versionado**
+Con respecto al versionado de las etapas del proyecto se va a utilizar un código numérico del tipo X.Y.Z:
+
+- X: Representa que se han incluido cambios de forma que el sistema puede ser incompatible con versiones anteriores del mismo. Es decir, cambios que afecten en gran medida al funcionamiento y uso de la aplicación.
+- Y: Debe cambiarse cuando se han incluido funcionalidades nuevas pero que siguen siendo compatibles con versiones anteriores de la aplicación.
+- Z: Representa que se han arreglado errores y la nueva versión del sistema sigue siendo compatible con versiones anteriores.
+
+4. **Integración continua**
+Con respecto a la integración continua, siguiendo el concepto popularizado por Martin Fowler, nos vamos a centrar en 10 principios:
+
+1\. Mantener un único repositorio de código 
+
+2\. Automatizar los build 
+
+3\. Hacer que los build sean auto-testeables 
+
+4\. Todo el mundo hace commit a la línea principal una vez al día. 
+
+5\. Todos los commits deben lanzar un trabajo de integración en una máquina de integración 
+
+6\. Hacer los build rápidos y cortos 
+
+7\. Hacer las pruebas en un clone del entorno de producción 
+
+8\. Hacer que sea fácil para todo el mundo acceder al último ejecutable 
+
+9\. Todo el mundo puede ver lo que está pasando 
+
+10\. Automatizar los despliegues
+
+Con esto, se pretende conseguir que se produzcan avances diarios y que todos los avances se pongan en común cada cierto tiempo para que se reduzcan los conflictos de merge y se eviten los problemas de integración. Así también conseguimos que todos los días se lance una versión funcional del sistema, lo que incrementa la moral de los trabajadores.
+
+En el proceso, se deben realizar de forma periódica análisis y revisiones de código para detectar bugs o posibles errores que puedan suponer un retraso mayor en un futuro, y poder solucionarlos antes de que se conviertan en problemas críticos para la aplicación.
+
+5. **Gestión de conflictos**
+Con respecto a la gestión de conflictos, podemos encontrar tres tipos:
+
+- De organización: estos se solucionarán con reuniones en las que están presente todos los miembros del equipo en la medida que sea posible. En dichas reuniones se intentará buscar una solución en la que todo el mundo esté de acuerdo. Si aun así esto no es posible, se optará por una solución democrática en la que ganará la decisión votada por la mayoría. Como último recurso, y si se trata de un problema grave, se comunicará el conflicto al profesor que impondrá una solución. El acta de la reunión quedará recogida en el documento de ***Diario del equipo***.
+
+- De participación: en caso de que un miembro del grupo deje de trabajar, se le dará una última oportunidad para incorporarse al proyecto mediante un *ultimátum*. Si esto no cambia la situación, se comunicará el hecho con el tutor y el miembro será expulsado del equipo.
+
+
+- Técnicos: si se producen errores que no estamos capacitados para solucionar o para los que no poseemos conocimiento suficiente, estos se comunicarán directamente al tutor especificando cómo se ha llegado al error, en qué modulo de la aplicación, el entorno en el que se ha producido, así como los pasos previos a que se produzca el mismo y los intentos ya realizados para intentar solucionar el error.
+
+6. **Gestión de incidencias**
+Con respecto a las incidencias, siempre que un miembro del grupo se encuentre con algún bug durante el desarrollo de alguna funcionalidad, este deberá crear una issue en GitHub indicando claramente el error producido, y los pasos previos realizados, así como la prioridad y la urgencia de la incidencia en cuestión.
+
 
 # 3 Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
