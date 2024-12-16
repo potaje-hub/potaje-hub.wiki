@@ -58,7 +58,7 @@ A estas opciones de filtrado, se han añadido dos adicionales: por un lado, tene
 
 - Download all datasets:
 
-- Register developer: 
+- Register developer: gracias a este WI los usuarios pueden ser developer o no. Para empezar se añadieron dos atributos al usuario que son "developer" y "github_user", se decidió junto al profesor que los usuarios que sean developer, puedan poner su nombre de usuario de Github. En la pestaña de sign up se añadió un botón donde se pregunta si quiere ser un usuario developer o no, en caso de marcar la casilla se abre otro recuadro donde se puede poner el nombre de usuario de Github. Tras registrarte, en la pestaña del perfil se indica si eres un usuario developer o no, y en caso afirmativo se muestra el nombre del usuario Github. También se puede editar en la pestaña de edición del perfil ser developer o no, si se desea convertirse en developer se exigirá un nombre de Github y en caso de querer dejar de ser developer, se quitará el usuario de Github.
 
 - Download in different formats:
 
