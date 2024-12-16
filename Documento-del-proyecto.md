@@ -153,6 +153,114 @@ Con respecto a las incidencias, siempre que un miembro del grupo se encuentre co
 # 3 Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
+Para el entorno de desarrollo se ha utilizado una imagen de Ubuntu obtenida del [repositorio oficial](https://ubuntu.com/download) y las versiones de todas las librerías utilizadas están implíticitas en el documento requirements.txt. A continuación, se explican los pasos necesarios para la instalación y puesta en marcha de la aplicación:
+
+## Prerequisites
+
+Antes de ejecutar la aplicación, asegúrate de tener instalado las siguientes librerías:
+
+- [Python 3.12+](https://www.python.org/downloads/)
+- [MySQL](https://dev.mysql.com/downloads/)
+- [Flask](https://flask.palletsprojects.com/)
+- [pip](https://pip.pypa.io/en/stable/)
+
+## Configurando el entorno
+
+1. Clona el repositorio:
+
+   ```bash
+   git clone https://github.com/potaje-hub/potaje-hub.git
+   
+   cd potaje-hub
+   ```
+
+2. Crea y activa un entorno virtual:
+
+   ```bash
+   python3 -m venv venv
+
+   source venv/bin/activate  # On Windows, use venv\Scripts\activate
+   ```
+
+3. Instala las dependencias requeridas:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Copia el fichero `.env` a partir del ejemplo propuesto:
+
+   ```bash
+   rm .env # Si ya tienes un fichero '.env' creado
+   cp .env.local.example .env
+   ```
+
+   Nota: El fichero '.env' contiene información sensible como credenciales de la base de datos o claves de API. Asegúrate de actualizarño con los valores apropiados si es necesario.
+
+5. Configura la base de datos:
+
+   - Instala y configura MariaDB:
+      ```sudo apt install mariadb-server -y
+      sudo systemctl start mariadb
+      sudo mysql_secure_installation
+      ```
+
+   - Log in en MySQL:
+     ```bash
+     mysql -u root -p
+     ```
+
+   - Crea una nueva base de datos:
+     ```sql
+     CREATE DATABASE uvlhub;
+     ```
+
+   - Crea un usuario y concédele privilegios:
+     ```sql
+     CREATE USER 'uvlhub_user'@'localhost' IDENTIFIED BY 'uvlhub_password';
+     GRANT ALL PRIVILEGES ON uvlhub.* TO 'uvlhub_user'@'localhost';
+     FLUSH PRIVILEGES;
+     ```
+
+   - Verifica el usuario y la base de datos:
+     ```sql
+     SHOW DATABASES;
+     SHOW GRANTS FOR 'uvlhub_user'@'localhost';
+     ```
+
+6. Configura la conexión con la base de datos en el fichero '.env'
+
+   Abre el fichero `.env` y establece las siguientes variables:
+   ```env
+   MARIADB_HOSTNAME=127.0.0.1
+   MARIADB_PORT=3306
+   MARIADB_DATABASE=uvlhub
+   MARIADB_USER=uvlhub_user
+   MARIADB_PASSWORD=uvlhub_password
+   ```
+
+7. Aplica las migraciones en la base de datos:
+
+   ```bash
+   flask db upgrade
+   ```
+
+8. Puebla la base de datos con los datos iniciales:
+
+   ```bash
+   rosemary db:seed
+   ```
+
+## Ejecuta la aplicación
+
+Una vez que se ha configurado el entorno, ejecuta la aplicación utilizando el comando:
+
+   ```bash
+   flask run --host=0.0.0.0
+   ```
+
+Esto iniciará el servidor web accesible en el navegador a través de `http://localhost:5000`.
+
 # 4 Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
