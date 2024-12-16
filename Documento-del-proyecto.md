@@ -72,14 +72,14 @@ A estas opciones de filtrado, se han añadido dos adicionales: por un lado, tene
 ## 2.2 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
-1. # **Política de ramas**
+### 1. **Política de ramas**
 Con respecto a la política de ramas:
 
 - Se dispondrá de una rama ***main*** siempre estable y funcional que contenga la versión de la última *release* del sistema. 
 - Por cada tarea que se vaya a realizar agregando nuevas funcionalidades al proyecto se creará una rama ***feature*** a partir de la última versión de la rama ***main.*** Una vez que se haya terminado la funcionalidad, se *mergeará* la *feature* con la *main* mediante una ***pull request*** que tendrá que ser revisada por, al menos, un miembro del grupo que no haya participado en la feature en cuestión. Una vez se complete la ***pull request***, la rama de la *feature* se eliminará automáticamente.
 - Para corregir errores o bugs se creará una rama aparte llamada ***hotfix*** a partir de la rama donde se quiera arreglar el error encontrado.
 
-2. **Política de *commits***
+### 2. **Política de *commits***
 Con respecto a la política de *commits* se respetará la estructura de ***conventional commits**,* de la forma:
 
 <type>[optional scope]: <description>
@@ -102,14 +102,14 @@ Por otro lado, y según el enunciado del proyecto:
 - Debe tener al menos los *commits* que se indican en el enunciado (0,2 *commits* por miembro del equipo y hora) y una participación homogénea de *commits* por parte de todos los componentes del equipo.
 
 
-3. **Política de versionado**
+### 3. **Política de versionado**
 Con respecto al versionado de las etapas del proyecto se va a utilizar un código numérico del tipo X.Y.Z:
 
 - X: Representa que se han incluido cambios de forma que el sistema puede ser incompatible con versiones anteriores del mismo. Es decir, cambios que afecten en gran medida al funcionamiento y uso de la aplicación.
 - Y: Debe cambiarse cuando se han incluido funcionalidades nuevas pero que siguen siendo compatibles con versiones anteriores de la aplicación.
 - Z: Representa que se han arreglado errores y la nueva versión del sistema sigue siendo compatible con versiones anteriores.
 
-4. **Integración continua**
+### 4. **Integración continua**
 Con respecto a la integración continua, siguiendo el concepto popularizado por Martin Fowler, nos vamos a centrar en 10 principios:
 
 1\. Mantener un único repositorio de código 
@@ -136,7 +136,7 @@ Con esto, se pretende conseguir que se produzcan avances diarios y que todos los
 
 En el proceso, se deben realizar de forma periódica análisis y revisiones de código para detectar bugs o posibles errores que puedan suponer un retraso mayor en un futuro, y poder solucionarlos antes de que se conviertan en problemas críticos para la aplicación.
 
-5. **Gestión de conflictos**
+### 5. **Gestión de conflictos**
 Con respecto a la gestión de conflictos, podemos encontrar tres tipos:
 
 - De organización: estos se solucionarán con reuniones en las que están presente todos los miembros del equipo en la medida que sea posible. En dichas reuniones se intentará buscar una solución en la que todo el mundo esté de acuerdo. Si aun así esto no es posible, se optará por una solución democrática en la que ganará la decisión votada por la mayoría. Como último recurso, y si se trata de un problema grave, se comunicará el conflicto al profesor que impondrá una solución. El acta de la reunión quedará recogida en el documento de ***Diario del equipo***.
@@ -146,7 +146,7 @@ Con respecto a la gestión de conflictos, podemos encontrar tres tipos:
 
 - Técnicos: si se producen errores que no estamos capacitados para solucionar o para los que no poseemos conocimiento suficiente, estos se comunicarán directamente al tutor especificando cómo se ha llegado al error, en qué modulo de la aplicación, el entorno en el que se ha producido, así como los pasos previos a que se produzca el mismo y los intentos ya realizados para intentar solucionar el error.
 
-6. **Gestión de incidencias**
+### 6. **Gestión de incidencias**
 Con respecto a las incidencias, siempre que un miembro del grupo se encuentre con algún bug durante el desarrollo de alguna funcionalidad, este deberá crear una issue en GitHub indicando claramente el error producido, y los pasos previos realizados, así como la prioridad y la urgencia de la incidencia en cuestión.
 
 
