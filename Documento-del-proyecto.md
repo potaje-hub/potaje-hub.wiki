@@ -72,7 +72,7 @@ A estas opciones de filtrado, se han añadido dos adicionales: por un lado, tene
 ## 2.2 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
-1. **Política de ramas**
+1. # **Política de ramas**
 Con respecto a la política de ramas:
 
 - Se dispondrá de una rama ***main*** siempre estable y funcional que contenga la versión de la última *release* del sistema. 
