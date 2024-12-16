@@ -27,7 +27,7 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Encina Martínez, Miguel](https://github.com/MiguelEncina) | 22 | 30 | 11131 | ZZ | 2, 11, 35, 43 | Advance filtering
+[Encina Martínez, Miguel](https://github.com/MiguelEncina) | 35 | 30 | 11131 | ZZ | 2, 11, 35, 43 | Advance filtering
 [Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 20 | 28 | 458 | 6 | 3, 56, 49, 52, 60 | Donwload all datasets
 [De Celis Hurtado, Fernando José](https://github.com/ferdehur) | 19 | 16 | 304 | 10 | 6, 51, 53, 54, 55, 65 | Register developer
 [Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 33 | 50 | 14841 | 7 | 4, 9, 10, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
