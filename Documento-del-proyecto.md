@@ -1,6 +1,6 @@
 # Apartados del documento 
 # Índice
-1. [Indicadores del proyecto](#indicadores-del-proyecto)
+1. (#indicadores-del-proyecto)
 2. [Resumen ejecutivo](#resumen-ejecutivo-800-palabras-aproximadamente)
 3. [Descripción del sistema](#descripción-del-sistema-1500-palabras-aproximadamente)
 4. [Entorno de desarrollo](#entorno-de-desarrollo-800-palabras-aproximadamente)
@@ -20,7 +20,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 **TOTAL** | 178  | 213 | 8697 | 56 | 32 | Descripción breve 
 
 
-# 2 Resumen ejecutivo (800 palabras aproximadamente)
+# 2 Resumen ejecutivo
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
 ## 2.1 Descripción del sistema (1.500 palabras aproximadamente)
