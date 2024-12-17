@@ -17,7 +17,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 36 | 63 | 2263 | 7 | 4, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
 [Godoy Fernandez, David](https://github.com/Davgodfer) | 21 | 17 | 288 | 6 | 5, 63 | Sign up validation 
 [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 42 | 56 | 3886 | 12 | 1, 26, 27, 31, 40, 44 | Bot integration
-**TOTAL** | 178  | 213 | 18.558 | tZZ | 32 | Descripción breve 
+**TOTAL** | 178  | 213 | 8697 | 56 | 32 | Descripción breve 
 
 
 # 2 Resumen ejecutivo (800 palabras aproximadamente)
