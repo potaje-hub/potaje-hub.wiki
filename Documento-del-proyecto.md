@@ -30,7 +30,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Encina Martínez, Miguel](https://github.com/MiguelEncina) | 35 | 30 | 11131 | ZZ | 9, 10, 11, 12, 35, 43 | Advance filtering
 [Castellanos Campaña, Pablo Jesús](https://github.com/Pablo-J-Castellanos) | 25 | 31 | 686 | 8 | 3, 56, 49, 52, 60, 70 | Donwload all datasets, Register developer (Edit profile)
 [De Celis Hurtado, Fernando José](https://github.com/ferdehur) | 19 | 16 | 304 | 10 | 6, 51, 53, 54, 55, 65 | Register developer
-[Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 36 | 50 | 14841 | 7 | 4, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
+[Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 36 | 50 | 2263 | 7 | 4, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
 [Godoy Fernandez, David](https://github.com/Davgodfer) | 21 | 17 | 288 | 6 | 5, 63 | Sign up validation 
 [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 42 | 56 | 3886 | 12 | 1, 26, 27, 31, 40, 44 | Bot integration
 **TOTAL** | 178  | 200 | 31.136 | tZZ | 32 | Descripción breve 
