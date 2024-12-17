@@ -25,7 +25,37 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 ## 2.1 Descripción del sistema (1.500 palabras aproximadamente)
 
-UvlHub es un repositorio de modelos de características en formato UVL siguiendo principios de la ciencia abierta, integrado con Zenodo para un almacenamiento robusto de los datos y para un analisis avanzado de los modelos.
+El proyecto desarrollado por potaje-hub tuvo como objetivo principal la implementación de nuevas funcionalidades para el sistema UVLHub. Además, permitió aplicar y mejorar técnicas de gestión de la configuración y trabajo en equipo para optimizar los procesos de desarrollo, pruebas y entrega de software.
+Funcionalidades desarrolladas por potaje hub
+El equipo potaje-hub estuvo a cargo del desarrollo de los siguientes work items, que mejoran la experiencia del usuario en UVLHub:
+    1. Bot Integration
+    2. Advanced Filtering
+    3. Download in Different Formats
+    4. Download all datasets
+    5. Sign-Up Validation
+    6. Sign-Up as a developer
+Gestión y Convenciones
+La integración de ambos grupos destacó por el acuerdo en seguir políticas y convenciones estandarizadas de commits, pull requests, issues y ramas, mejorando la claridad y legibilidad del proceso de desarrollo. Los principales mecanismos implementados fueron:
+    • Ramas: La rama main está protegida y solo se actualiza mediante pull requests aprobadas. Las ramas se nombran según el propósito: características, corrección de errores o cambios solicitados.
+    • Commits: Uso de Conventional Commits con el identificador de la issue correspondiente, aprovechando las capacidades de GitHub para enlazar commits e issues.
+    • Issues: Implementación de plantillas predefinidas para work items, bugs y cambios que garantizan la información necesaria para el desarrollo.
+    • Pull Requests: Deben tener un nombre coincidente con la issue de origen para facilitar su trazabilidad.
+Estas prácticas permitieron una gestión eficiente de los cambios y mejoras en la aplicación. Se detallaran más adelante.
+Diseño e Implementación de Pruebas
+El proyecto incluyó distintas pruebas para asegurar el funcionamiento esperado:
+    1. Pruebas Unitarias: Validan la lógica de métodos, servicios o repositorios específicos. Ejecutadas con pytest.
+    2. Pruebas de Interfaz: Simulan la interacción del usuario con la aplicación web (búsqueda, clics, pulsaciones de teclas). Ejecutadas con pytest.
+    3. Pruebas de Rendimiento: Evalúan la capacidad de respuesta ante acceso concurrente de múltiples usuarios. Ejecutadas con Locust.
+Automatización con Workflows de GitHub
+Se implementaron workflows automatizados para optimizar el desarrollo:
+    • Docker: Se sube una imagen a Docker Hub cada vez que se hace un merge a main.
+    • Python Linting with Flake8: Uso de herramientas de linting para identificar errores de estilo y "malos olores" en el código.
+    • Commits Syntax Checker: Validación de que todos los commits cumplan con el formato Conventional Commits.
+    • Codacy CI : Implementación de herramientas como Codacy para detección temprana de errores y evaluación de métricas.
+    • Deploy to Render: Automatización del despliegue en Render, eliminando procesos manuales.
+Estas automatizaciones aceleraron la revisión e integración de cambios, garantizando una mayor calidad y eficiencia en el desarrollo.
+Despliegue con Docker
+La aplicación, además de desplegarse en Render, está disponible en contenedores Docker, con imágenes publicadas en Docker Hub. Estas imágenes incluyen todas las dependencias necesarias y los puertos configurados, facilitando un despliegue sencillo sin configuraciones adicionales.
 
 Durante la realización del proyecto de potaje-hub, se han implementado las siguientes propuestas de cambio, recogidas en *work items* (WI):
 
