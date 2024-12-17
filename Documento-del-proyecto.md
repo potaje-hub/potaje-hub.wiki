@@ -1,6 +1,6 @@
 # Apartados del documento 
 # Índice
-1. (#indicadores-del-proyecto)
+1. [Indicadores del proyecto]
 2. [Resumen ejecutivo](#resumen-ejecutivo-800-palabras-aproximadamente)
 3. [Descripción del sistema](#descripción-del-sistema-1500-palabras-aproximadamente)
 4. [Entorno de desarrollo](#entorno-de-desarrollo-800-palabras-aproximadamente)
