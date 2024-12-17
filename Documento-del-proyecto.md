@@ -72,6 +72,8 @@ Estas automatizaciones aceleraron la revisión e integración de cambios, garant
 
 La aplicación, además de desplegarse en Render, está disponible en contenedores Docker, con imágenes publicadas en Docker Hub. Estas imágenes incluyen todas las dependencias necesarias y los puertos configurados, facilitando un despliegue sencillo sin configuraciones adicionales.
 
+# Work items
+
 Durante la realización del proyecto de potaje-hub, se han implementado las siguientes propuestas de cambio, recogidas en *work items* (WI):
 
 - **Advance filtering:** en este WI se ha modificado el módulo de explore, ya existente en el proyecto original, que se encargaba de obtener los *datasets* de la base de datos implementando *queries* que soportaban la posibilidad de filtrar dichos *datasets* según autor, título, descripción, afiliación, etc. a través de una entrada de texto; así como por tipos u ordenados de más recientes a más antiguos y viceversa.
