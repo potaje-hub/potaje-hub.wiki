@@ -70,7 +70,7 @@ Estas automatizaciones aceleraron la revisión e integración de cambios, garant
 La aplicación, además de desplegarse en Render, está disponible en contenedores Docker, con imágenes publicadas en Docker Hub. Estas imágenes incluyen todas las dependencias necesarias y los puertos configurados, facilitando un despliegue sencillo sin configuraciones adicionales.
 
 
-## 2.1 Descripción del sistema (1.500 palabras aproximadamente)
+## 2.1 Descripción del sistema
 
 # Work items
 
@@ -98,7 +98,7 @@ Después de horas de investigación y desarrollo, se implementó con éxito el b
   La implementación prioriza la accesibilidad y la sencillez de uso, facilitando que los usuarios puedan interactuar con Uvlhub desde cualquier lugar y en cualquier momento. Gracias a esta solución, se mejora notablemente la portabilidad de la plataforma, permitiendo su uso tanto desde smartphones como desde PCs con un mínimo intercambio de mensajes.
 
 
-## 2.2 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## 2.2 Visión global del proceso de desarrollo
 
 ### 1. **Política de ramas**
 Con respecto a la política de ramas:
@@ -193,7 +193,7 @@ Pongamos el ejemplo de que queremos añadir una nueva fucionalidad al proyecto q
 10. Posteriormente, y si no se ha realizado antes de manera automática mediante el mensaje de los commits, se cerraría la issue correspondiente agregando un comentario para informar al usuario inicial de la adición de esta nueva funcionalidad.
 
 
-# 3 Entorno de desarrollo (800 palabras aproximadamente)
+# 3 Entorno de desarrollo
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 Para el entorno de desarrollo se ha utilizado una imagen de Ubuntu obtenida del [repositorio oficial](https://ubuntu.com/download) y las librerías utilizadas y sus respectivas versiones se encuentran contenidas en el documento _requirements.txt_. A continuación, se explican los pasos necesarios para la instalación y puesta en marcha de la aplicación:
