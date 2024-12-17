@@ -30,6 +30,7 @@ El proyecto desarrollado por potaje-hub tuvo como objetivo principal la implemen
 # Funcionalidades desarrolladas por potaje hub
 
 El equipo potaje-hub estuvo a cargo del desarrollo de los siguientes work items, que mejoran la experiencia del usuario en UVLHub:
+
     1. Bot Integration
     2. Advanced Filtering
     3. Download in Different Formats
@@ -51,10 +52,12 @@ Estas prácticas permitieron una gestión eficiente de los cambios y mejoras en 
 # Diseño e Implementación de Pruebas
 
 El proyecto incluyó distintas pruebas para asegurar el funcionamiento esperado:
-    1. Pruebas Unitarias: Validan la lógica de métodos, servicios o repositorios específicos. Ejecutadas con pytest.
-    2. Pruebas de Interfaz: Simulan la interacción del usuario con la aplicación web (búsqueda, clics, pulsaciones de teclas). Ejecutadas con pytest.
-    3. Pruebas de Rendimiento: Evalúan la capacidad de respuesta ante acceso concurrente de múltiples usuarios. Ejecutadas con Locust.
+
+- Pruebas Unitarias: Validan la lógica de métodos, servicios o repositorios específicos. Ejecutadas con pytest.
+- Pruebas de Interfaz: Simulan la interacción del usuario con la aplicación web (búsqueda, clics, pulsaciones de teclas). Ejecutadas con pytest.
+- Pruebas de Rendimiento: Evalúan la capacidad de respuesta ante acceso concurrente de múltiples usuarios. Ejecutadas con Locust.
 Automatización con Workflows de GitHub
+
 Se implementaron workflows automatizados para optimizar el desarrollo:
     • Docker: Se sube una imagen a Docker Hub cada vez que se hace un merge a main.
     • Python Linting with Flake8: Uso de herramientas de linting para identificar errores de estilo y "malos olores" en el código.
