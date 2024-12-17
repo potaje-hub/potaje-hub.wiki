@@ -40,7 +40,7 @@ A estas opciones de filtrado, se han añadido dos adicionales: por un lado, tene
 
 - **Fakenodo:** El WI de fakenodo hace que al subir un dataset simule que se ha subido a fakenodo y en la parte de uvlhub salga como sincronizado con zenodo. Esto se ha hecho creando primero un deposition.json en Zenodo de manera que sirva como mockup para las funciones dentro del proyecto, se ha modificado las rutas que se hace uso en el services de zenodo para que haga uso de las rutas de fakenodo en vez de las de zenodo. El depositions.json se encuentra a su vez en el proyecto dentro del módulo fakenodo.
 
-- **Sign up validation:**
+- **Sign up validation:** Este WI tiene como objetivo aumentar la seguridad en la aplicación de uvlhub.io, primero se añadió un atributo "is_confirmed" de forma que el email no fuera valido hasta que se confirmara, se ha modificado el modulo de auth, añadiendo una funcionalidad que permita enviar un email al correo introducido en el formulario al hacer un sign up, de modo que se reciba un correo con una url, la que permite confirmar el email utilizado en el registro de la cuenta.
 
 - **Bot integration:** se vio positiva la implementación de algún tipo de bot externo a la aplicación que de alguna manera aportara alguna ventaja para el uso de uvlhub. Para ello, se decidió valorar la opción de crear un bot en la plataforma de mensajería **Telegram**, debido a su amplia distribución y supuesta baja complejidad.
 Después de horas de investigación y desarrollo, se implementó con éxito el bot de Telegram, identificado como @uvlhub_potaje_hub_bot. Este bot permite:
