@@ -31,21 +31,21 @@ El proyecto desarrollado por potaje-hub tuvo como objetivo principal la implemen
 
 El equipo potaje-hub estuvo a cargo del desarrollo de los siguientes work items, que mejoran la experiencia del usuario en UVLHub:
 
-- **Download in different formats:** Bot Integration
-    2. Advanced Filtering
-    3. Download in Different Formats
-    4. Download all datasets
-    5. Sign-Up Validation
-    6. Sign-Up as a developer
+- Bot Integration
+- Advanced Filtering
+- Download in Different Formats
+- Download all datasets
+- Sign-Up Validation
+- Sign-Up as a developer
 
 # Gestión y Convenciones
 
 La integración de ambos grupos destacó por el acuerdo en seguir políticas y convenciones estandarizadas de commits, pull requests, issues y ramas, mejorando la claridad y legibilidad del proceso de desarrollo. Los principales mecanismos implementados fueron:
 
-    • Ramas: La rama main está protegida y solo se actualiza mediante pull requests aprobadas. Las ramas se nombran según el propósito: características, corrección de errores o cambios solicitados.
-    • Commits: Uso de Conventional Commits con el identificador de la issue correspondiente, aprovechando las capacidades de GitHub para enlazar commits e issues.
-    • Issues: Implementación de plantillas predefinidas para work items, bugs y cambios que garantizan la información necesaria para el desarrollo.
-    • Pull Requests: Deben tener un nombre coincidente con la issue de origen para facilitar su trazabilidad.
+- Ramas: La rama main está protegida y solo se actualiza mediante pull requests aprobadas. Las ramas se nombran según el propósito: características, corrección de errores o cambios solicitados.
+- Commits: Uso de Conventional Commits con el identificador de la issue correspondiente, aprovechando las capacidades de GitHub para enlazar commits e issues.
+- Issues: Implementación de plantillas predefinidas para work items, bugs y cambios que garantizan la información necesaria para el desarrollo.
+- Pull Requests: Deben tener un nombre coincidente con la issue de origen para facilitar su trazabilidad.
 
 Estas prácticas permitieron una gestión eficiente de los cambios y mejoras en la aplicación. Se detallaran más adelante.
 
