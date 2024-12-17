@@ -1,11 +1,11 @@
 # Apartados del documento 
 # Índice
 1. **Indicadores del proyecto**
-2. [Resumen ejecutivo](#resumen-ejecutivo-800-palabras-aproximadamente)
-3. [Descripción del sistema](#descripción-del-sistema-1500-palabras-aproximadamente)
-4. [Entorno de desarrollo](#entorno-de-desarrollo-800-palabras-aproximadamente)
-4. [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
-5. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
+2. **Resumen ejecutivo**
+3. **Descripción del sistema**
+4. **Entorno de desarrollo**
+5. **Ejercicio de propuesta de cambio**
+6. **Conclusiones y trabajo futuro**
 
 # 1 Indicadores del proyecto
 
