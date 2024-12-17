@@ -21,9 +21,6 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 
 
 # 2 Resumen ejecutivo
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
-
-## 2.1 Descripción del sistema (1.500 palabras aproximadamente)
 
 El proyecto desarrollado por potaje-hub tuvo como objetivo principal la implementación de nuevas funcionalidades para el sistema UVLHub. Además, permitió aplicar y mejorar técnicas de gestión de la configuración y trabajo en equipo para optimizar los procesos de desarrollo, pruebas y entrega de software.
 
@@ -71,6 +68,9 @@ Estas automatizaciones aceleraron la revisión e integración de cambios, garant
 # Despliegue con Docker
 
 La aplicación, además de desplegarse en Render, está disponible en contenedores Docker, con imágenes publicadas en Docker Hub. Estas imágenes incluyen todas las dependencias necesarias y los puertos configurados, facilitando un despliegue sencillo sin configuraciones adicionales.
+
+
+## 2.1 Descripción del sistema (1.500 palabras aproximadamente)
 
 # Work items
 
