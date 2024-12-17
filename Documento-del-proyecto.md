@@ -1,15 +1,3 @@
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases. 
-
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en una página del [wiki](https://1984.lsi.us.es/wiki-egc/) de la asignatura.  
-
-Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Este curso se recomienda que el documento se aloje o bien en el [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/) o bien en el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. En todo caso, debe ser un documento elaborado en formato [wiki]. 
-
-Tenga en cuenta los siguientes comentarios generales: 
-
-* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-
 # Apartados del documento 
 # Índice
 1. [Indicadores del proyecto](#indicadores-del-proyecto)
@@ -19,11 +7,7 @@ Tenga en cuenta los siguientes comentarios generales:
 4. [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
 5. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
 
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
-
 # 1 Indicadores del proyecto
-
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -35,19 +19,11 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 42 | 56 | 3886 | 12 | 1, 26, 27, 31, 40, 44 | Bot integration
 **TOTAL** | 178  | 213 | 18.558 | tZZ | 32 | Descripción breve 
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Horas: número de horas empleadas en el proyecto
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
 
 # 2 Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
 ## 2.1 Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 UvlHub es un repositorio de modelos de características en formato UVL siguiendo principios de la ciencia abierta, integrado con Zenodo para un almacenamiento robusto de los datos y para un analisis avanzado de los modelos.
 
@@ -76,7 +52,6 @@ Después de horas de investigación y desarrollo, se implementó con éxito el b
 
 
 ## 2.2 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
 ### 1. **Política de ramas**
 Con respecto a la política de ramas:
@@ -176,7 +151,7 @@ Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 
 Para el entorno de desarrollo se ha utilizado una imagen de Ubuntu obtenida del [repositorio oficial](https://ubuntu.com/download) y las librerías utilizadas y sus respectivas versiones se encuentran contenidas en el documento _requirements.txt_. A continuación, se explican los pasos necesarios para la instalación y puesta en marcha de la aplicación:
 
-## Prerequisites
+## Prerequisitos
 
 Antes de ejecutar la aplicación, asegúrate de tener instalado las siguientes librerías:
 
@@ -282,13 +257,11 @@ Una vez que se ha configurado el entorno, ejecuta la aplicación utilizando el c
 
 Esto iniciará el servidor web accesible en el navegador a través de `http://localhost:5000`.
 
-# 4 Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+# 4 Ejercicio de propuesta de cambio 
 
 El ejercicio propuesto será modificar el botón de "Download all" del Work Item "Download all datasets". Se propone simplemente cambiar el color del botón ya que este ejercicio se enfoca más en la gestión de la configuración y como trataremos dicho cambio.
 
 # 5 Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
 
 Como conclusión, el trabajo realizado en este proyecto, ha sido muy lucrativo para aprendizaje de todos los miembros del equipo de desarrollo. En este proyecto hemos aprendido la importancia del cómo se deben hacer las cosas y la necesidad de establecer unas pautas a seguir para que todos los integrantes del equipo funcionen siguiendo el mismo flujo de trabajo de modo que se facilite la coordinación y la compenetración, reduciendo eficazmente el número de conflictos que pueden llegar a aparecer a lo largo del proyecto. 
 
