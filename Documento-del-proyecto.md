@@ -26,7 +26,9 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 ## 2.1 Descripción del sistema (1.500 palabras aproximadamente)
 
 El proyecto desarrollado por potaje-hub tuvo como objetivo principal la implementación de nuevas funcionalidades para el sistema UVLHub. Además, permitió aplicar y mejorar técnicas de gestión de la configuración y trabajo en equipo para optimizar los procesos de desarrollo, pruebas y entrega de software.
-Funcionalidades desarrolladas por potaje hub
+
+# Funcionalidades desarrolladas por potaje hub
+
 El equipo potaje-hub estuvo a cargo del desarrollo de los siguientes work items, que mejoran la experiencia del usuario en UVLHub:
     1. Bot Integration
     2. Advanced Filtering
@@ -34,14 +36,20 @@ El equipo potaje-hub estuvo a cargo del desarrollo de los siguientes work items,
     4. Download all datasets
     5. Sign-Up Validation
     6. Sign-Up as a developer
-Gestión y Convenciones
+
+# Gestión y Convenciones
+
 La integración de ambos grupos destacó por el acuerdo en seguir políticas y convenciones estandarizadas de commits, pull requests, issues y ramas, mejorando la claridad y legibilidad del proceso de desarrollo. Los principales mecanismos implementados fueron:
+
     • Ramas: La rama main está protegida y solo se actualiza mediante pull requests aprobadas. Las ramas se nombran según el propósito: características, corrección de errores o cambios solicitados.
     • Commits: Uso de Conventional Commits con el identificador de la issue correspondiente, aprovechando las capacidades de GitHub para enlazar commits e issues.
     • Issues: Implementación de plantillas predefinidas para work items, bugs y cambios que garantizan la información necesaria para el desarrollo.
     • Pull Requests: Deben tener un nombre coincidente con la issue de origen para facilitar su trazabilidad.
+
 Estas prácticas permitieron una gestión eficiente de los cambios y mejoras en la aplicación. Se detallaran más adelante.
-Diseño e Implementación de Pruebas
+
+# Diseño e Implementación de Pruebas
+
 El proyecto incluyó distintas pruebas para asegurar el funcionamiento esperado:
     1. Pruebas Unitarias: Validan la lógica de métodos, servicios o repositorios específicos. Ejecutadas con pytest.
     2. Pruebas de Interfaz: Simulan la interacción del usuario con la aplicación web (búsqueda, clics, pulsaciones de teclas). Ejecutadas con pytest.
