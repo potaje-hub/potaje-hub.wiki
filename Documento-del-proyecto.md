@@ -194,7 +194,6 @@ Pongamos el ejemplo de que queremos añadir una nueva fucionalidad al proyecto q
 
 
 # 3 Entorno de desarrollo
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 Para el entorno de desarrollo se ha utilizado una imagen de Ubuntu obtenida del [repositorio oficial](https://ubuntu.com/download) y las librerías utilizadas y sus respectivas versiones se encuentran contenidas en el documento _requirements.txt_. A continuación, se explican los pasos necesarios para la instalación y puesta en marcha de la aplicación:
 
