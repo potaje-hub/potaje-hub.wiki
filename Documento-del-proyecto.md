@@ -32,8 +32,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [De Celis Hurtado, Fernando José](https://github.com/ferdehur) | 19 | 16 | 304 | 10 | 6, 51, 53, 54, 55, 65 | Register developer
 [Noguera Gonzalez, Héctor](https://github.com/HectorNG480) | 36 | 50 | 14841 | 7 | 4, 24, 38, 47, 57, 58 | Download in different formats, Fakenodo
 [Godoy Fernandez, David](https://github.com/Davgodfer) | 21 | 17 | 288 | 6 | 5, 63 | Sign up validation 
-[Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 27 | 56 | 3886 | ZZ | 1, 26, 27, 31, 40, 44 | Bot integration
-**TOTAL** | 163  | 200 | 31.136 | tZZ | 32 | Descripción breve 
+[Tortorici Bartús, Daniel](https://github.com/DanTorBar) | 42 | 56 | 3886 | 12 | 1, 26, 27, 31, 40, 44 | Bot integration
+**TOTAL** | 178  | 200 | 31.136 | tZZ | 32 | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
@@ -53,20 +53,26 @@ UvlHub es un repositorio de modelos de características en formato UVL siguiendo
 
 Durante la realización del proyecto de potaje-hub, se han implementado las siguientes propuestas de cambio, recogidas en *work items* (WI):
 
-- Advance filtering: en este WI se ha modificado el módulo de explore, ya existente en el proyecto original, que se encargaba de obtener los *datasets* de la base de datos implementando *queries* que soportaban la posibilidad de filtrar dichos *datasets* según autor, título, descripción, afiliación, etc. a través de una entrada de texto; así como por tipos u ordenados de más recientes a más antiguos y viceversa.
+- **Advance filtering:** en este WI se ha modificado el módulo de explore, ya existente en el proyecto original, que se encargaba de obtener los *datasets* de la base de datos implementando *queries* que soportaban la posibilidad de filtrar dichos *datasets* según autor, título, descripción, afiliación, etc. a través de una entrada de texto; así como por tipos u ordenados de más recientes a más antiguos y viceversa.
 A estas opciones de filtrado, se han añadido dos adicionales: por un lado, tenemos el filtrado por número de modelos; y, por otro lado, tenemos el filtrado por número de *features*.  Ambos filtrados están implementados mediante la entrada de un valor númerico implementada en el html de la vista, que se pasa en la petición del método hacia el controlador del archivo routes.js, que a su vez lo pasa al servicio, que lo hace llegar hasta el repositorio donde se combina con el resto de filtrados ya existentes mediante la operación lógica **and**. El método comprueba el valor introducido por el usuario en la entrada, con los valores de las métricas de cada dataset almacenadas en la base de datos.
 
-- Download all datasets:
+- **Download all datasets:**
 
-- Register developer: gracias a este WI los usuarios pueden ser developer o no. Para empezar se añadieron dos atributos al usuario que son "developer" y "github_user", se decidió junto al profesor que los usuarios que sean developer, puedan poner su nombre de usuario de Github. En la pestaña de sign up se añadió un botón donde se pregunta si quiere ser un usuario developer o no, en caso de marcar la casilla se abre otro recuadro donde se puede poner el nombre de usuario de Github. Tras registrarte, en la pestaña del perfil se indica si eres un usuario developer o no, y en caso afirmativo se muestra el nombre del usuario Github. También se puede editar en la pestaña de edición del perfil ser developer o no, si se desea convertirse en developer se exigirá un nombre de Github y en caso de querer dejar de ser developer, se quitará el usuario de Github.
+- **Register developer:** gracias a este WI los usuarios pueden ser developer o no. Para empezar se añadieron dos atributos al usuario que son "developer" y "github_user", se decidió junto al profesor que los usuarios que sean developer, puedan poner su nombre de usuario de Github. En la pestaña de sign up se añadió un botón donde se pregunta si quiere ser un usuario developer o no, en caso de marcar la casilla se abre otro recuadro donde se puede poner el nombre de usuario de Github. Tras registrarte, en la pestaña del perfil se indica si eres un usuario developer o no, y en caso afirmativo se muestra el nombre del usuario Github. También se puede editar en la pestaña de edición del perfil ser developer o no, si se desea convertirse en developer se exigirá un nombre de Github y en caso de querer dejar de ser developer, se quitará el usuario de Github.
 
-- Download in different formats:
+- **Download in different formats:**
 
-- Fakenodo:
+- **Fakenodo:**
 
-- Sign up validation:
+- **Sign up validation:**
 
-- Bot integration:
+- **Bot integration:** se vio positiva la implementación de algún tipo de bot externo a la aplicación que de alguna manera aportara alguna ventaja para el uso de uvlhub. Para ello, se decidió valorar la opción de crear un bot en la plataforma de mensajería **Telegram**, debido a su amplia distribución y supuesta baja complejidad.
+Después de horas de investigación y desarrollo, se implementó con éxito el bot de Telegram, identificado como @uvlhub_potaje_hub_bot. Este bot permite:
+  * Iniciar sesión en el portal de uvlhub.
+  * Mostrar la lista de _datasets_ del usuario.
+  * Subir _datasets_ y conjuntos de ellos a la plataforma de manera cómoda y práctica.
+
+  La implementación prioriza la accesibilidad y la sencillez de uso, facilitando que los usuarios puedan interactuar con Uvlhub desde cualquier lugar y en cualquier momento. Gracias a esta solución, se mejora notablemente la portabilidad de la plataforma, permitiendo su uso tanto desde smartphones como desde PCs con un mínimo intercambio de mensajes.
 
 
 ## 2.2 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
@@ -82,13 +88,15 @@ Con respecto a la política de ramas:
 ### 2. **Política de *commits***
 Con respecto a la política de *commits* se respetará la estructura de ***conventional commits**,* de la forma:
 
+```
 <type>[optional scope]: <description>
 
 [optional body]
 
 [optional footer(s)]
+```
 
-Donde *type* puede ser*:*
+Donde *type* puede ser:
 
 - **fix**: si se trata de un error o bugs 
 - **feat**: en caso de que se añada una nueva funcionalidad.
@@ -112,25 +120,25 @@ Con respecto al versionado de las etapas del proyecto se va a utilizar un códig
 ### 4. **Integración continua**
 Con respecto a la integración continua, siguiendo el concepto popularizado por Martin Fowler, nos vamos a centrar en 10 principios:
 
-1\. Mantener un único repositorio de código 
+  1. Mantener un único repositorio de código.
 
-2\. Automatizar los build 
+  2. Automatizar los build.
 
-3\. Hacer que los build sean auto-testeables 
+  3. Hacer que los build sean auto-testeables.
 
-4\. Todo el mundo hace commit a la línea principal una vez al día. 
+  4. Todo el mundo hace commit a la línea principal una vez al día. 
 
-5\. Todos los commits deben lanzar un trabajo de integración en una máquina de integración 
+  5. Todos los commits deben lanzar un trabajo de integración en una máquina de integración.
 
-6\. Hacer los build rápidos y cortos 
+  6. Hacer los build rápidos y cortos.
 
-7\. Hacer las pruebas en un clone del entorno de producción 
+  7. Hacer las pruebas en un clone del entorno de producción.
 
-8\. Hacer que sea fácil para todo el mundo acceder al último ejecutable 
+  8. Hacer que sea fácil para todo el mundo acceder al último ejecutable.
 
-9\. Todo el mundo puede ver lo que está pasando 
+  9. Todo el mundo puede ver lo que está pasando.
 
-10\. Automatizar los despliegues
+   10. Automatizar los despliegues.
 
 Con esto, se pretende conseguir que se produzcan avances diarios y que todos los avances se pongan en común cada cierto tiempo para que se reduzcan los conflictos de merge y se eviten los problemas de integración. Así también conseguimos que todos los días se lance una versión funcional del sistema, lo que incrementa la moral de los trabajadores.
 
@@ -139,25 +147,25 @@ En el proceso, se deben realizar de forma periódica análisis y revisiones de c
 ### 5. **Gestión de conflictos**
 Con respecto a la gestión de conflictos, podemos encontrar tres tipos:
 
-- De organización: estos se solucionarán con reuniones en las que están presente todos los miembros del equipo en la medida que sea posible. En dichas reuniones se intentará buscar una solución en la que todo el mundo esté de acuerdo. Si aun así esto no es posible, se optará por una solución democrática en la que ganará la decisión votada por la mayoría. Como último recurso, y si se trata de un problema grave, se comunicará el conflicto al profesor que impondrá una solución. El acta de la reunión quedará recogida en el documento de ***Diario del equipo***.
+- **De organización:** estos se solucionarán con reuniones en las que están presente todos los miembros del equipo en la medida que sea posible. En dichas reuniones se intentará buscar una solución en la que todo el mundo esté de acuerdo. Si aun así esto no es posible, se optará por una solución democrática en la que ganará la decisión votada por la mayoría. Como último recurso, y si se trata de un problema grave, se comunicará el conflicto al profesor que impondrá una solución. El acta de la reunión quedará recogida en el documento de ***Diario del equipo***.
 
-- De participación: en caso de que un miembro del grupo deje de trabajar, se le dará una última oportunidad para incorporarse al proyecto mediante un *ultimátum*. Si esto no cambia la situación, se comunicará el hecho con el tutor y el miembro será expulsado del equipo.
+- **De participación:** en caso de que un miembro del grupo deje de trabajar, se le dará una última oportunidad para incorporarse al proyecto mediante un *ultimátum*. Si esto no cambia la situación, se comunicará el hecho con el tutor y el miembro será expulsado del equipo.
 
 
-- Técnicos: si se producen errores que no estamos capacitados para solucionar o para los que no poseemos conocimiento suficiente, estos se comunicarán directamente al tutor especificando cómo se ha llegado al error, en qué modulo de la aplicación, el entorno en el que se ha producido, así como los pasos previos a que se produzca el mismo y los intentos ya realizados para intentar solucionar el error.
+- **Técnicos:** si se producen errores que no estamos capacitados para solucionar o para los que no poseemos conocimiento suficiente, estos se comunicarán directamente al tutor especificando cómo se ha llegado al error, en qué modulo de la aplicación, el entorno en el que se ha producido, así como los pasos previos a que se produzca el mismo y los intentos ya realizados para intentar solucionar el error.
 
 ### 6. **Gestión de incidencias**
-Con respecto a las incidencias, siempre que un miembro del grupo se encuentre con algún bug durante el desarrollo de alguna funcionalidad, este deberá crear una issue en GitHub indicando claramente el error producido, y los pasos previos realizados, así como la prioridad y la urgencia de la incidencia en cuestión.
+Con respecto a las incidencias, siempre que un miembro del grupo se encuentre con algún bug durante el desarrollo de alguna funcionalidad, este deberá crear una issue haciendo uso de la plantilla implementada en GitHub, indicando claramente el error producido, y los pasos previos realizados, así como la prioridad y la urgencia de la incidencia en cuestión.
 
 ### 7. **Ejemplo de cambio**
 Pongamos el ejemplo de que queremos añadir una nueva fucionalidad al proyecto que nos ha llegado mediante una solicitud de cambio a través de una issue en GitHub de un usuario como, por ejemplo, añadir una funcionalidad para intercambiar mensajes con los autores de los modelos. El equipo de desarrollo procedería de la siguiente forma:
-1. evaluaría y analizaría el impacto del cambio, y etiquetaría la issue según la prioridad, la dificultad y rol. La issue permanecería en el repositorio hasta que el equipo considere oportuno abordarla dependiendo del resto de issues y la prioridad de cada una.
+1. Evaluaría y analizaría el impacto del cambio, etiquetando la issue según la prioridad, la dificultad y rol. La issue permanecería en el repositorio hasta que el equipo considere oportuno abordarla dependiendo del resto de issues y la prioridad de cada una.
 2. Una vez que es momento de abordar la issue, se asignaría esta a uno o varios miembros del equipo de desarrollo y se repartiría el trabajo.
 3. Los encargados de la issue crearían una nueva rama, a partir de la rama main, que está siempre actualizada y con una versión estable, con el nombre feat-messagebox, por ejemplo.
-4. En esa nueva rama, se implementaría toda la funcionalidad con sus correspondientes tests para asegurarse de que todo funciona correctamente.
+4. En esa nueva rama, se implementaría toda la funcionalidad y/o mejoras con sus correspondientes tests para asegurarse de que todo funciona correctamente.
 5. Una vez que se ha terminado por completo la funcionalidad, se actualiza la rama con el contenido de la rama **main** mediante un pull, en caso de que la rama **main** haya sufrido modificaciones en el proceso, para resolver los posibles conflictos de *merge* en la nueva rama y no en **main** directamente.
 6. Una vez que está la rama estable y sin conflictos con todo funcionando, se crea una *pull request* para introducir los cambios en la rama **main**. 
-7. Se comprueba que la *pull request* pasa todos los checks de los *workflows* y una o varias personas del equipo que **no** hayan trabajado en la implementación de la funcionalidad, comprueba que todo funcione correctamente.
+7. Tras comprobar que la *pull request* pasa todos los checks de los *workflows*, la revisión de esta se le asigna a una o varias personas del equipo que **no** hayan trabajado en la implementación de la funcionalidad, comprobando de manera activa que los distintos cambios e implementaciones sean correctos y exento de errores.
 8. Si se encuentran errores, el revisor agrega un comentario en la *pull request* solicitando la revisión y arreglo de ese error. Si se trata de un error importante, se crearía, además, una issue con los detalles del fallo.
 9. Si todo está en orden, el revisor aprueba la *pull request* y se añadiría el contenido de la funcionalidad definitivamente en la rama **main**. 
 10. Posteriormente, y si no se ha realizado antes de manera automática mediante el mensaje de los commits, se cerraría la issue correspondiente agregando un comentario para informar al usuario inicial de la adición de esta nueva funcionalidad.
@@ -166,7 +174,7 @@ Pongamos el ejemplo de que queremos añadir una nueva fucionalidad al proyecto q
 # 3 Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
-Para el entorno de desarrollo se ha utilizado una imagen de Ubuntu obtenida del [repositorio oficial](https://ubuntu.com/download) y las versiones de todas las librerías utilizadas están implícitas en el documento requirements.txt o utilizan la última versión. A continuación, se explican los pasos necesarios para la instalación y puesta en marcha de la aplicación:
+Para el entorno de desarrollo se ha utilizado una imagen de Ubuntu obtenida del [repositorio oficial](https://ubuntu.com/download) y las librerías utilizadas y sus respectivas versiones se encuentran contenidas en el documento _requirements.txt_. A continuación, se explican los pasos necesarios para la instalación y puesta en marcha de la aplicación:
 
 ## Prerequisites
 
@@ -208,7 +216,7 @@ Antes de ejecutar la aplicación, asegúrate de tener instalado las siguientes l
    cp .env.local.example .env
    ```
 
-   Nota: El fichero '.env' contiene información sensible como credenciales de la base de datos o claves de API. Asegúrate de actualizarño con los valores apropiados si es necesario.
+   Nota: El fichero '.env' contiene información sensible como credenciales de la base de datos o claves de API. Asegúrate de actualizarlo con los valores apropiados si es necesario.
 
 5. Configura la base de datos:
 
@@ -282,10 +290,11 @@ El ejercicio propuesto será modificar el botón de "Download all" del Work Item
 # 5 Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
 
-Como conclusión, el trabajo realizado en este proyecto, ha sido muy lucrativo para aprendizaje de todos los miembros del equipo de desarrollo. En este proyecto hemos aprendido la importancia del cómo se hacen las cosas y la necesidad de establecer unas pautas a seguir para que todos los integrantes del equipo funcionen de la misma forma de modo que se facilite la coordinación y la compenetración y se reduzca eficazmente el número de conflictos que pueden llegar a aparecer a lo largo del proyecto. 
+Como conclusión, el trabajo realizado en este proyecto, ha sido muy lucrativo para aprendizaje de todos los miembros del equipo de desarrollo. En este proyecto hemos aprendido la importancia del cómo se deben hacer las cosas y la necesidad de establecer unas pautas a seguir para que todos los integrantes del equipo funcionen siguiendo el mismo flujo de trabajo de modo que se facilite la coordinación y la compenetración, reduciendo eficazmente el número de conflictos que pueden llegar a aparecer a lo largo del proyecto. 
 
 Durante el desarrollo del proyecto el equipo ha ido mejorando en estas competencias y se ha visto el progreso con el paso de las semanas en la implementación de tareas de integración continua, automatización o elaboración de plantillas. También hemos experimentado el proceso de madurez dentro del equipo de desarrollo y de como, a través de la comunicacion y el respeto, se ha conseguido que todos trabajemos para alcanzar un objetivo común y podamos finalizar con las tareas propuestas por la asignatura.
 
 De cara a implementaciones futuras para este proyecto, hemos pensado en algunas propuestas de mejora que podrían resultar interesantes y útiles de cara al producto final:
 - Implementación de un buzón de intercambio de mensajes entre usuarios, o añadir comentarios directamente a los autores de los modelos.
+- Mejora del aspecto visual de la plataforma, pues es bastante básico y podría ser bastante más atractivo a la vista.
  
