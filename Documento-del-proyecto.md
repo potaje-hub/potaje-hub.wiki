@@ -67,7 +67,9 @@ Se implementaron workflows automatizados para optimizar el desarrollo:
 - Deploy to Render: Automatización del despliegue en Render, eliminando procesos manuales.
 
 Estas automatizaciones aceleraron la revisión e integración de cambios, garantizando una mayor calidad y eficiencia en el desarrollo.
-Despliegue con Docker
+
+# Despliegue con Docker
+
 La aplicación, además de desplegarse en Render, está disponible en contenedores Docker, con imágenes publicadas en Docker Hub. Estas imágenes incluyen todas las dependencias necesarias y los puertos configurados, facilitando un despliegue sencillo sin configuraciones adicionales.
 
 Durante la realización del proyecto de potaje-hub, se han implementado las siguientes propuestas de cambio, recogidas en *work items* (WI):
