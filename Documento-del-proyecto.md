@@ -31,7 +31,7 @@ El proyecto desarrollado por potaje-hub tuvo como objetivo principal la implemen
 
 El equipo potaje-hub estuvo a cargo del desarrollo de los siguientes work items, que mejoran la experiencia del usuario en UVLHub:
 
-    1. Bot Integration
+- **Download in different formats:** Bot Integration
     2. Advanced Filtering
     3. Download in Different Formats
     4. Download all datasets
