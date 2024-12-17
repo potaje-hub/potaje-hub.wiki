@@ -60,11 +60,11 @@ Automatización con Workflows de GitHub
 
 Se implementaron workflows automatizados para optimizar el desarrollo:
 
-    • Docker: Se sube una imagen a Docker Hub cada vez que se hace un merge a main.
-    • Python Linting with Flake8: Uso de herramientas de linting para identificar errores de estilo y "malos olores" en el código.
-    • Commits Syntax Checker: Validación de que todos los commits cumplan con el formato Conventional Commits.
-    • Codacy CI : Implementación de herramientas como Codacy para detección temprana de errores y evaluación de métricas.
-    • Deploy to Render: Automatización del despliegue en Render, eliminando procesos manuales.
+- Docker: Se sube una imagen a Docker Hub cada vez que se hace un merge a main.
+- Python Linting with Flake8: Uso de herramientas de linting para identificar errores de estilo y "malos olores" en el código.
+- Commits Syntax Checker: Validación de que todos los commits cumplan con el formato Conventional Commits.
+- Codacy CI : Implementación de herramientas como Codacy para detección temprana de errores y evaluación de métricas.
+- Deploy to Render: Automatización del despliegue en Render, eliminando procesos manuales.
 
 Estas automatizaciones aceleraron la revisión e integración de cambios, garantizando una mayor calidad y eficiencia en el desarrollo.
 Despliegue con Docker
