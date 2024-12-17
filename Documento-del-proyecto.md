@@ -60,7 +60,7 @@ A estas opciones de filtrado, se han añadido dos adicionales: por un lado, tene
 
 - **Register developer:** gracias a este WI los usuarios pueden ser developer o no. Para empezar se añadieron dos atributos al usuario que son "developer" y "github_user", se decidió junto al profesor que los usuarios que sean developer, puedan poner su nombre de usuario de Github. En la pestaña de sign up se añadió un botón donde se pregunta si quiere ser un usuario developer o no, en caso de marcar la casilla se abre otro recuadro donde se puede poner el nombre de usuario de Github. Tras registrarte, en la pestaña del perfil se indica si eres un usuario developer o no, y en caso afirmativo se muestra el nombre del usuario Github. También se puede editar en la pestaña de edición del perfil ser developer o no, si se desea convertirse en developer se exigirá un nombre de Github y en caso de querer dejar de ser developer, se quitará el usuario de Github.
 
-- **Download in different formats:**
+- **Download in different formats:** Este WI funciona de manera en la que dentro de un especifico dataset, en la parte de archivos nos encontramos un botón adicional que pone Download All y al desplegarlo salen tres opciones para exportar los archivos del dataset a otro formato. Estos formatos son Glencoe, Splot y DIMACS, al pulsar cualquiera de estos botones se nos descargar un zip con los archivos del dataset en el correspondiente formato. El WI se ha hecho mediante el uso de las funciones de exportar a estos formatos en el modulo flamapy.
 
 - **Fakenodo:**
 
