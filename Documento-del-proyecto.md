@@ -62,7 +62,7 @@ A estas opciones de filtrado, se han añadido dos adicionales: por un lado, tene
 
 - **Download in different formats:** Este WI funciona de manera en la que dentro de un especifico dataset, en la parte de archivos nos encontramos un botón adicional que pone Download All y al desplegarlo salen tres opciones para exportar los archivos del dataset a otro formato. Estos formatos son Glencoe, Splot y DIMACS, al pulsar cualquiera de estos botones se nos descargar un zip con los archivos del dataset en el correspondiente formato. El WI se ha hecho mediante el uso de las funciones de exportar a estos formatos en el modulo flamapy.
 
-- **Fakenodo:**
+- **Fakenodo:** El WI de fakenodo hace que al subir un dataset simule que se ha subido a fakenodo y en la parte de uvlhub salga como sincronizado con zenodo. Esto se ha hecho creando primero un deposition.json en Zenodo de manera que sirva como mockup para las funciones dentro del proyecto, se ha modificado las rutas que se hace uso en el services de zenodo para que haga uso de las rutas de fakenodo en vez de las de zenodo. El depositions.json se encuentra a su vez en el proyecto dentro del módulo fakenodo.
 
 - **Sign up validation:**
 
